@@ -4,6 +4,7 @@ import fs from 'node:fs';
 
 import * as core from '@actions/core';
 import axios, { isAxiosError } from 'axios';
+
 import { parseGhaArgv } from '../dist/lib/parseGhaArgv.js';
 import { writeCommandResult } from '../dist/lib/workflowCommands.js';
 

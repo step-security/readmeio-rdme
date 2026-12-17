@@ -4,7 +4,6 @@
  * refused before the parser sees the slug. Separators, `?`, `#`, and dot
  * segments are left to the parser check below.
  */
-// oxlint-disable-next-line no-control-regex -- ASCII controls are not a single path segment
 const ASCII_CONTROLS = /[\u0000-\u001f\u007f]/;
 
 /**
