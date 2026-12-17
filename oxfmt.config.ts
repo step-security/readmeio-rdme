@@ -15,8 +15,6 @@ export default defineConfig(
       'coverage/',
 
       // release build artifacts
-      '.changeset/',
-      'CHANGELOG.md',
       'dist/',
       'documentation/commands',
       'dist-gha/',
