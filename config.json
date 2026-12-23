@@ -5,8 +5,8 @@
   "action_type": "node",
   "upstream": {
     "repository": "readmeio/rdme",
-    "synced_tag": "v10.10.1",
-    "synced_commit": "ddeeeaf11f42cfab0d49100b503ab4489817acd6",
+    "synced_tag": "v12.0.0",
+    "synced_commit": "971281d1ad2b03a97156e9062df4d3ae07efc682",
     "archived": false
   },
   "build": {
