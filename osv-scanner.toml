@@ -1,7 +1,115 @@
 [[IgnoredVulns]]
+id = "GHSA-25mm-r35j-6hgm"
+reason = "tar@7.5.22 is a transitive dependency of npm@11.x inside @oclif/plugin-plugins. The npm plugin-installation code (which uses tar for package extraction) is not invoked during GitHub Action execution, and tar is not bundled in dist-gha/run.cjs. Fixing requires tar>=8.0.0 which is outside npm@11.x's semver range; no base package upgrade path exists without overrides."
+
+[[IgnoredVulns]]
+id = "GHSA-343g-5v7x-x325"
+reason = "tar@7.5.22 is a transitive dependency of npm@11.x inside @oclif/plugin-plugins. The npm plugin-installation code (which uses tar for package extraction) is not invoked during GitHub Action execution, and tar is not bundled in dist-gha/run.cjs. Fixing requires tar>=8.0.0 which is outside npm@11.x's semver range; no base package upgrade path exists without overrides."
+
+[[IgnoredVulns]]
+id = "GHSA-3wwj-8j6r-q339"
+reason = "tar@7.5.22 is a transitive dependency of npm@11.x inside @oclif/plugin-plugins. The npm plugin-installation code (which uses tar for package extraction) is not invoked during GitHub Action execution, and tar is not bundled in dist-gha/run.cjs. Fixing requires tar>=8.0.0 which is outside npm@11.x's semver range; no base package upgrade path exists without overrides."
+
+[[IgnoredVulns]]
+id = "GHSA-4pf9-5fpx-xmr6"
+reason = "tar@7.5.22 is a transitive dependency of npm@11.x inside @oclif/plugin-plugins. The npm plugin-installation code (which uses tar for package extraction) is not invoked during GitHub Action execution, and tar is not bundled in dist-gha/run.cjs. Fixing requires tar>=8.0.0 which is outside npm@11.x's semver range; no base package upgrade path exists without overrides."
+
+[[IgnoredVulns]]
+id = "GHSA-5qxq-cgm8-6j7r"
+reason = "tar@7.5.22 is a transitive dependency of npm@11.x inside @oclif/plugin-plugins. The npm plugin-installation code (which uses tar for package extraction) is not invoked during GitHub Action execution, and tar is not bundled in dist-gha/run.cjs. Fixing requires tar>=8.0.0 which is outside npm@11.x's semver range; no base package upgrade path exists without overrides."
+
+[[IgnoredVulns]]
+id = "GHSA-6wwr-g865-f46r"
+reason = "tar@7.5.22 is a transitive dependency of npm@11.x inside @oclif/plugin-plugins. The npm plugin-installation code (which uses tar for package extraction) is not invoked during GitHub Action execution, and tar is not bundled in dist-gha/run.cjs. Fixing requires tar>=8.0.0 which is outside npm@11.x's semver range; no base package upgrade path exists without overrides."
+
+[[IgnoredVulns]]
+id = "GHSA-72fp-85cc-g945"
+reason = "tar@7.5.22 is a transitive dependency of npm@11.x inside @oclif/plugin-plugins. The npm plugin-installation code (which uses tar for package extraction) is not invoked during GitHub Action execution, and tar is not bundled in dist-gha/run.cjs. Fixing requires tar>=8.0.0 which is outside npm@11.x's semver range; no base package upgrade path exists without overrides."
+
+[[IgnoredVulns]]
+id = "GHSA-7c32-79xj-j3jp"
+reason = "tar@7.5.22 is a transitive dependency of npm@11.x inside @oclif/plugin-plugins. The npm plugin-installation code (which uses tar for package extraction) is not invoked during GitHub Action execution, and tar is not bundled in dist-gha/run.cjs. Fixing requires tar>=8.0.2 which is outside npm@11.x's semver range; no base package upgrade path exists without overrides."
+
+[[IgnoredVulns]]
+id = "GHSA-9239-v992-p74f"
+reason = "tar@7.5.22 is a transitive dependency of npm@11.x inside @oclif/plugin-plugins. The npm plugin-installation code (which uses tar for package extraction) is not invoked during GitHub Action execution, and tar is not bundled in dist-gha/run.cjs. Fixing requires tar>=8.0.0 which is outside npm@11.x's semver range; no base package upgrade path exists without overrides."
+
+[[IgnoredVulns]]
+id = "GHSA-98v3-7xjr-fg83"
+reason = "tar@7.5.22 is a transitive dependency of npm@11.x inside @oclif/plugin-plugins. The npm plugin-installation code (which uses tar for package extraction) is not invoked during GitHub Action execution, and tar is not bundled in dist-gha/run.cjs. Fixing requires tar>=8.0.0 which is outside npm@11.x's semver range; no base package upgrade path exists without overrides."
+
+[[IgnoredVulns]]
+id = "GHSA-9hmx-4f52-v64x"
+reason = "tar@7.5.22 is a transitive dependency of npm@11.x inside @oclif/plugin-plugins. The npm plugin-installation code (which uses tar for package extraction) is not invoked during GitHub Action execution, and tar is not bundled in dist-gha/run.cjs. Fixing requires tar>=8.0.0 which is outside npm@11.x's semver range; no base package upgrade path exists without overrides."
+
+[[IgnoredVulns]]
+id = "GHSA-ffhw-4r4q-5cwv"
+reason = "tar@7.5.22 is a transitive dependency of npm@11.x inside @oclif/plugin-plugins. The npm plugin-installation code (which uses tar for package extraction) is not invoked during GitHub Action execution, and tar is not bundled in dist-gha/run.cjs. Fixing requires tar>=8.0.0 which is outside npm@11.x's semver range; no base package upgrade path exists without overrides."
+
+[[IgnoredVulns]]
+id = "GHSA-gvrf-jx37-rjv5"
+reason = "tar@7.5.22 is a transitive dependency of npm@11.x inside @oclif/plugin-plugins. The npm plugin-installation code (which uses tar for package extraction) is not invoked during GitHub Action execution, and tar is not bundled in dist-gha/run.cjs. Fixing requires tar>=8.0.0 which is outside npm@11.x's semver range; no base package upgrade path exists without overrides."
+
+[[IgnoredVulns]]
+id = "GHSA-hqgx-p3r3-2cfg"
+reason = "tar@7.5.22 is a transitive dependency of npm@11.x inside @oclif/plugin-plugins. The npm plugin-installation code (which uses tar for package extraction) is not invoked during GitHub Action execution, and tar is not bundled in dist-gha/run.cjs. Fixing requires tar>=8.0.0 which is outside npm@11.x's semver range; no base package upgrade path exists without overrides."
+
+[[IgnoredVulns]]
+id = "GHSA-jmj2-9c5q-vw73"
+reason = "tar@7.5.22 is a transitive dependency of npm@11.x inside @oclif/plugin-plugins. The npm plugin-installation code (which uses tar for package extraction) is not invoked during GitHub Action execution, and tar is not bundled in dist-gha/run.cjs. Fixing requires tar>=8.0.0 which is outside npm@11.x's semver range; no base package upgrade path exists without overrides."
+
+[[IgnoredVulns]]
+id = "GHSA-mhqm-9wj8-w7r4"
+reason = "tar@7.5.22 is a transitive dependency of npm@11.x inside @oclif/plugin-plugins. The npm plugin-installation code (which uses tar for package extraction) is not invoked during GitHub Action execution, and tar is not bundled in dist-gha/run.cjs. Fixing requires tar>=8.0.0 which is outside npm@11.x's semver range; no base package upgrade path exists without overrides."
+
+[[IgnoredVulns]]
+id = "GHSA-mpg7-vg3p-wc3m"
+reason = "tar@7.5.22 is a transitive dependency of npm@11.x inside @oclif/plugin-plugins. The npm plugin-installation code (which uses tar for package extraction) is not invoked during GitHub Action execution, and tar is not bundled in dist-gha/run.cjs. Fixing requires tar>=8.0.0 which is outside npm@11.x's semver range; no base package upgrade path exists without overrides."
+
+[[IgnoredVulns]]
+id = "GHSA-p96f-8xj2-g85p"
+reason = "tar@7.5.22 is a transitive dependency of npm@11.x inside @oclif/plugin-plugins. The npm plugin-installation code (which uses tar for package extraction) is not invoked during GitHub Action execution, and tar is not bundled in dist-gha/run.cjs. Fixing requires tar>=8.0.0 which is outside npm@11.x's semver range; no base package upgrade path exists without overrides."
+
+[[IgnoredVulns]]
+id = "GHSA-ph3c-p786-j4rp"
+reason = "tar@7.5.22 is a transitive dependency of npm@11.x inside @oclif/plugin-plugins. The npm plugin-installation code (which uses tar for package extraction) is not invoked during GitHub Action execution, and tar is not bundled in dist-gha/run.cjs. Fixing requires tar>=7.5.24 but npm@11.x's lockfile pins 7.5.22; no base package upgrade path exists without overrides."
+
+[[IgnoredVulns]]
+id = "GHSA-qv2w-fc3h-pm27"
+reason = "tar@7.5.22 is a transitive dependency of npm@11.x inside @oclif/plugin-plugins. The npm plugin-installation code (which uses tar for package extraction) is not invoked during GitHub Action execution, and tar is not bundled in dist-gha/run.cjs. Fixing requires tar>=8.0.0 which is outside npm@11.x's semver range; no base package upgrade path exists without overrides."
+
+[[IgnoredVulns]]
+id = "GHSA-rgjp-p5j7-w36x"
+reason = "tar@7.5.22 is a transitive dependency of npm@11.x inside @oclif/plugin-plugins. The npm plugin-installation code (which uses tar for package extraction) is not invoked during GitHub Action execution, and tar is not bundled in dist-gha/run.cjs. Fixing requires tar>=8.0.0 which is outside npm@11.x's semver range; no base package upgrade path exists without overrides."
+
+[[IgnoredVulns]]
+id = "GHSA-wpwg-r92p-fjjh"
+reason = "tar@7.5.22 is a transitive dependency of npm@11.x inside @oclif/plugin-plugins. The npm plugin-installation code (which uses tar for package extraction) is not invoked during GitHub Action execution, and tar is not bundled in dist-gha/run.cjs. Fixing requires tar>=8.0.0 which is outside npm@11.x's semver range; no base package upgrade path exists without overrides."
+
+[[IgnoredVulns]]
+id = "GHSA-xm6h-2993-3ch9"
+reason = "tar@7.5.22 is a transitive dependency of npm@11.x inside @oclif/plugin-plugins. The npm plugin-installation code (which uses tar for package extraction) is not invoked during GitHub Action execution, and tar is not bundled in dist-gha/run.cjs. Fixing requires tar>=8.0.0 which is outside npm@11.x's semver range; no base package upgrade path exists without overrides."
+
+[[IgnoredVulns]]
 id = "GHSA-3g3m-2fjr-6pw4"
-reason = "glob@13.x is a transitive dependency of npm@11.x inside @oclif/plugin-plugins. The npm plugin-installation code is not invoked during GitHub Action execution and the vulnerable glob code is only used for npm's internal file operations, not reachable from the action's command input. No upstream fix available as npm@11.x (latest) still depends on glob@^13.x."
+reason = "glob@13.x is a transitive dependency of npm@11.x inside @oclif/plugin-plugins. The npm plugin-installation code is not invoked during GitHub Action execution and the vulnerable glob code is only used for npm's internal file operations, not reachable from the action's command input. No upstream fix available as npm@11.x and npm@12.x (latest) still depends on glob@^13.x; fix requires glob@14.x."
+
+[[IgnoredVulns]]
+id = "GHSA-qxr8-q827-836c"
+reason = "glob@13.x is a transitive dependency of npm@11.x inside @oclif/plugin-plugins. The npm plugin-installation code is not invoked during GitHub Action execution and the vulnerable glob code is only used for npm's internal file operations, not reachable from the action's command input. No upstream fix available as npm@11.x and npm@12.x (latest) still depends on glob@^13.x; fix requires glob@14.x."
 
 [[IgnoredVulns]]
 id = "GHSA-g3hv-75wg-m249"
 reason = "minimatch@10.2.x is flagged via package-lock.json but does not affect the GitHub Action: (1) minimatch@10.2.5 from npm@11.x inside @oclif/plugin-plugins is only used for npm's internal file operations, not reachable during action execution; (2) minimatch@10.2.6 from @oclif/core@4.x is not present in the current dist-gha bundle. Fix requires upgrading to @oclif/core@5.x, blocked pending upstream (readmeio/rdme) adoption."
+
+[[IgnoredVulns]]
+id = "GHSA-c859-jr93-m5j4"
+reason = "minimatch@10.2.5 is a transitive dependency of npm@11.x inside @oclif/plugin-plugins. The npm plugin-installation code is not invoked during GitHub Action execution and minimatch is not bundled in dist-gha/run.cjs. Fix requires minimatch>=11.0.8 (major version bump); no base package upgrade path exists as npm@11.x and npm@12.x (latest) both depend on minimatch@^10.x."
+
+[[IgnoredVulns]]
+id = "GHSA-67xj-gfww-g738"
+reason = "postcss-selector-parser@7.1.6 is a transitive dependency of @npmcli/query@5.0.0 inside npm@11.x inside @oclif/plugin-plugins. The npm plugin-installation code is not invoked during GitHub Action execution and postcss-selector-parser is not bundled in dist-gha/run.cjs. Fix is in 7.1.8 within the ^7.0.0 range but requires a lockfile-level update; no base package upgrade path exists as @oclif/plugin-plugins@7.0.22 is the latest."
+
+[[IgnoredVulns]]
+id = "GHSA-fc4x-77cm-c82f"
+reason = "promzard@3.0.1 is a transitive dependency of init-package-json inside npm@11.x inside @oclif/plugin-plugins. The npm plugin-installation code is not invoked during GitHub Action execution and promzard is not bundled in dist-gha/run.cjs. No fixed version is available upstream."
